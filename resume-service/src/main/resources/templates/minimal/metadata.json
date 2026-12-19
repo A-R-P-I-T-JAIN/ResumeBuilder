@@ -1,0 +1,10 @@
+{
+  "id": "b78a9c2b-e1c5-4d2b-aa78-3a9d82fb1f10",
+  "name": "Minimal",
+  "description": "Highly minimalist design with compact layout, elegant typographic hierarchy, and extreme readability, designed for engineers and consultants.",
+  "version": "1.0.0",
+  "author": "Google Deepmind team",
+  "previewImage": "https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?auto=format&fit=crop&q=80&w=300",
+  "active": true,
+  "category": "Minimal"
+}

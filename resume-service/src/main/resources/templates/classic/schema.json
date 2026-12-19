@@ -1,0 +1,26 @@
+{
+  "supportedSections": [
+    "summary",
+    "education",
+    "experience",
+    "projects",
+    "skills",
+    "achievements",
+    "certifications"
+  ],
+  "sectionOrder": [
+    "summary",
+    "experience",
+    "education",
+    "projects",
+    "skills",
+    "achievements",
+    "certifications"
+  ],
+  "limits": {
+    "maxProjects": 5,
+    "maxExperience": 5,
+    "maxHighlights": 5,
+    "maxSkills": 15
+  }
+}

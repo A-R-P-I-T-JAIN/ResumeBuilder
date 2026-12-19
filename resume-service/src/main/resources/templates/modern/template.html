@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>{{displayName}} - Resume</title>
+  <style>
+    {{CSS_STYLES}}
+  </style>
+</head>
+<body>
+  <div class="resume-container">
+    <header class="header">
+      <div class="header-main">
+        <h1>{{displayName}}</h1>
+        <p class="headline">{{headline}}</p>
+      </div>
+      <div class="header-aside">
+        <div class="contact-info">
+          {{contactDetails}}
+        </div>
+        <div class="socials">
+          {{socialLinks}}
+        </div>
+      </div>
+    </header>
+
+    <main class="content">
+      {{SECTIONS}}
+    </main>
+  </div>
+</body>
+</html>

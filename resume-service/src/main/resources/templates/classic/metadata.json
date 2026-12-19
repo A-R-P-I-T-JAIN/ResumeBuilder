@@ -1,0 +1,10 @@
+{
+  "id": "c89b0d3c-f2d6-5e3c-bb89-4b0e93ac2d20",
+  "name": "Classic",
+  "description": "Traditional serif-based professional layout ideal for banking, finance, and corporate management.",
+  "version": "1.0.0",
+  "author": "Google Deepmind team",
+  "previewImage": "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&q=80&w=300",
+  "active": true,
+  "category": "Professional"
+}

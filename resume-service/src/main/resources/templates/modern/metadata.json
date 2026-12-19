@@ -1,0 +1,10 @@
+{
+  "id": "d90c1e4d-03e7-6f4d-cc90-5c1f04bd3e30",
+  "name": "Modern",
+  "description": "Clean modern layout using slate accent colors and a structured layout, ideal for tech, start-ups, and product managers.",
+  "version": "1.0.0",
+  "author": "Google Deepmind team",
+  "previewImage": "https://images.unsplash.com/photo-1512486130939-2c4f79935e4f?auto=format&fit=crop&q=80&w=300",
+  "active": true,
+  "category": "Modern"
+}

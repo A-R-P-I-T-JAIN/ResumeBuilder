@@ -1,0 +1,76 @@
+spring:
+  application:
+    name: resume-service
+
+  # PostgreSQL Configuration
+  datasource:
+    url: jdbc:postgresql://localhost:5432/resume_service_db
+    username: postgres
+    password: postgres
+    driver-class-name: org.postgresql.Driver
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 5
+      idle-timeout: 30000
+      connection-timeout: 20000
+
+  # JPA Configuration
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        format_sql: true
+
+  # Spring AI Configuration (Binds to Groq's OpenAI-compatible API)
+  ai:
+    openai:
+      api-key: ${GROQ_API_KEY}
+      base-url: ${GROQ_BASE_URL:https://api.groq.com/openai}
+      chat:
+        options:
+          model: ${GROQ_MODEL:llama-3.3-70b-versatile}
+          temperature: ${GROQ_TEMPERATURE:0.7}
+          max-tokens: ${GROQ_MAX_TOKENS:1800}
+
+# Server Configuration
+server:
+  port: 8083
+
+# JWT Configuration (shared symmetric secret with Auth/Profile Services)
+jwt:
+  secret: ${JWT_SECRET:Y2hhbmdlLXRoaXMtdG8tYS1zZWN1cmUtcmFuZG9tLXNlY3JldC1rZXktaW4tcHJvZHVjdGlvbi1lbnZpcm9ubWVudA==}
+
+# Groq Specific Configuration (as requested)
+groq:
+  api-key: ${GROQ_API_KEY}
+  base-url: ${GROQ_BASE_URL:https://api.groq.com/openai}
+  model: ${GROQ_MODEL:llama-3.3-70b-versatile}
+  temperature: ${GROQ_TEMPERATURE:0.7}
+  max-tokens: ${GROQ_MAX_TOKENS:4096}
+
+# Profile Service WebClient Configuration
+profile-service:
+  base-url: ${PROFILE_SERVICE_URL:http://localhost:8082}
+  connect-timeout: 5000
+  read-timeout: 10000
+  retry-count: 2
+
+# SpringDoc OpenAPI Configuration
+springdoc:
+  api-docs:
+    path: /api-docs
+  swagger-ui:
+    path: /swagger-ui.html
+    operations-sorter: method
+
+# Logging Configuration
+logging:
+  level:
+    root: INFO
+    com.resumeservice.resume: DEBUG
+    org.springframework.security: INFO
+  pattern:
+    console: "%d{yyyy-MM-dd HH:mm:ss} [%thread] %-5level %logger{36} - %msg%n"
